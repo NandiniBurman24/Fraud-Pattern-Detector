@@ -1,0 +1,19 @@
+tx_id,timestamp,amount,device_id,location,merchant
+1,2025-11-30 01:23:00,450.00,deviceA,Kolkata,merchantA
+2,2025-11-30 01:25:30,490.00,deviceA,Kolkata,merchantA
+3,2025-11-30 02:50:10,12000.00,deviceB,Delhi,merchantB
+4,2025-11-30 14:10:00,200.00,deviceA,Kolkata,merchantC
+5,2025-11-30 23:55:00,1500.00,deviceC,Kolkata,merchantD
+6,2025-11-30 23:58:30,1800.00,deviceC,Mumbai,merchantD
+7,2025-11-30 23:59:50,1750.00,deviceC,Mumbai,merchantD
+8,2025-11-30 12:00:00,50.00,deviceA,Kolkata,merchantE
+9,2025-11-30 12:01:00,50.00,deviceA,Kolkata,merchantE
+10,2025-11-30 12:02:00,50.00,deviceA,Kolkata,merchantE
+11,2025-11-30 12:03:00,50.00,deviceA,Kolkata,merchantE
+12,2025-11-30 12:04:00,50.00,deviceA,Kolkata,merchantE
+13,2025-11-30 12:05:00,50.00,deviceA,Kolkata,merchantE
+14,2025-11-30 12:06:00,50.00,deviceA,Kolkata,merchantE
+15,2025-11-30 12:07:00,50.00,deviceA,Kolkata,merchantE
+16,2025-11-30 12:08:00,50.00,deviceA,Kolkata,merchantE
+17,2025-11-30 12:09:00,50.00,deviceA,Kolkata,merchantE
+18,2025-11-30 12:10:00,50.00,deviceA,Kolkata,merchantE
