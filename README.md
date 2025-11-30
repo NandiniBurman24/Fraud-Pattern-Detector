@@ -29,7 +29,6 @@ A compact rule-based fraud scoring demo for transaction streams.
 - Decision-science teams use rule engines and scoring systems.
 - Easy to extend: add geolocation distance, merchant risk lists, time-series features, or ML fallback.
 
-## Resume line (copy-paste)
-- **Fraud Pattern Detector (Python)** — Built a rule-based fraud scoring system that assigns per-transaction risk scores using heuristics (large amount, odd hour, new device, geo-change, rapid frequency). Implemented data parsing and clear alert summaries for decision-making teams.
+
 
 
